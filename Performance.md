@@ -1,6 +1,8 @@
 
 ## Average Draw Time (ms)
 
+These were calculated by taking the average of 20 individual draw calls.
+
 |                               | 10,000 Points | 100,000 Points | 1,000,000 Points |
 |-------------------------------|---------------|----------------|------------------|
 | Chrome (56.0.2924.87)         | 4.208ms       | 4.399ms        | 4.460ms          |
